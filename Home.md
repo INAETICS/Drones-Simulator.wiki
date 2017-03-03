@@ -43,3 +43,12 @@ TODO:
 - Docker vanuit een bundel aansturen
 - Docker images genereren / bouwen uitzoeken
 - Eerste sprints e.d. afspreken op basis van eerste onderzoek
+
+# 03-03-2017
+
+Afspraak eerste sprint:
+@Jan-Jelle overzicht maken van Publisher Subscriber frameworks + (felix + docker + deployment naar docker images)
+@Mart uitzoeken OSGI communicatie tussen bundels (werkend voorbeeld)
+@Wybren+Sebas afmaken overzicht globale interfaces
+@Sebas eerste opzet van physics engine
+@Wybren overzicht maken van gebruik Intellij + OSGI + felix
