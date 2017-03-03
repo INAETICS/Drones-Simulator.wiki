@@ -2,8 +2,8 @@
 
 Agenda:
 - ~~Telefoonnummers~~
-~~- Kijken naar dag bij Thales~~
-- Milestones
+- ~~Kijken naar dag bij Thales~~
+- ~~Milestones~~
 - Eerste design
 - Planning
 - Verantwoordelijkheden
@@ -20,11 +20,6 @@ Risico's
 @Achterlopen van data met stream van environment naar etcd
 @Verschillende modi overal. Hoe zit het met code veranderen i.p.v. hardcoden
 @lifecycles definieren en overzichtelijk houden
-
-
-| b |
-|---|
-| a |
 
 # 27-02-2017
 
