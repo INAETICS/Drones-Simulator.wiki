@@ -60,3 +60,13 @@ Vrijdag willen we werken aan:
 - Planning
 - Deliverables (requirements document)
 - Hoe gaan we testen
+   Eerste idee:
+     - Selectief weinig unit testen
+     - Geen model-based testing van de architectuur
+     - Bundle-niveau testen is het belangrijkste (alleen een uitdaging i.v.m. bundle dependencies en mocks schrijven etc)
+     - Programma-niveau (bijv. een drone, de game engine of de instance manager) testen kan waarschijnlijk vrij gemakkelijk, maar laten nog even in het midden of we dit op den duur willen of niet.
+     - Manier van testen afhankelijk van de bundle/programma
+        - Rule sets in game engine per bundle
+        - Drone wordt compleet getest
+        - Instance manager wordt nog even naar gekeken
+        - ...
