@@ -52,3 +52,11 @@ Afspraak eerste sprint:
 - @Wybren+Sebas afmaken overzicht globale interfaces
 - @Sebas eerste opzet van physics engine
 - @Wybren overzicht maken van gebruik Intellij + OSGI + felix
+
+
+# 08-03-2017
+
+Vrijdag willen we werken aan:
+- Planning
+- Deliverables (requirements document)
+- Hoe gaan we testen
