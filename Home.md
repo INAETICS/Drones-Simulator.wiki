@@ -70,3 +70,8 @@ Vrijdag willen we werken aan:
         - Drone wordt compleet getest
         - Instance manager wordt nog even naar gekeken
         - ...
+
+
+# 10-03-2016
+- Travis gebruiken voor geautomatiseerd testen
+- Test plan zelf is prima
