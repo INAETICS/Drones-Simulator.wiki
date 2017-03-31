@@ -5,11 +5,11 @@ For milestones 0 and 1 we only need the following messages.
 DroneMessage
 |---------------------------|
 |Position: D3Vector         |
-|Direction: D3PoleCoordinate| Absolute direction
+|Direction: D3PoleCoordinate (Absolute direction)|
 |Velocity: D3Vector         |
 |Acceleration: D3Vector     |
 
 ControlMessage            
 |---------------------------|
-|Direction: D3PoleCoordinate| Relative direction change
+|Direction: D3PoleCoordinate (Relative direction change)| 
 |Acceleration: D3Vector     |
