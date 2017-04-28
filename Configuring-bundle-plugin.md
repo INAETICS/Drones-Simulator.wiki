@@ -10,7 +10,7 @@ When using the command `mvn package`, by default there is no OSGi bundle created
 In the `<Export-Package>` element you add packages that the bundle should export. This is your own code that needs to be included in the bundle and can be used when your package is required by other packages.
 
 ## Embed Dependency
-In the `<Embed-Dependency>` element you add required dependencies. We have to examples.
+In the `<Embed-Dependency>` element you add required dependencies. We have two examples.
 ```
 api;groupId=org.inaetics.dronessimulator.pubsub;scope=compile|runtime
 ```
