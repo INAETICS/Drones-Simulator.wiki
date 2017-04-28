@@ -4,7 +4,7 @@ When using the Apache Felix Bundle Plugin you need to configure to export the re
 This description is based on our attempt to configure the pubsub with Felix.
 
 ## Use packaging
-When using the command `mvn package`, by default there is no OSGi bundle created. It would then be required to run `mvn bundle:bundle`. Adding `<packaging>bundle</packaging>` to the `<project>` element this bundling is done automatically. We added this underneath `<artifactId>`. 
+When using the command `mvn package`, by default there is no OSGi bundle created. It would then be required to run `mvn bundle:bundle`. Adding ```<packaging>bundle</packaging>``` to the `<project>` element this bundling is done automatically. We added this underneath `<artifactId>`. 
 
 ## Export package
 In the `<Export-Package>` element you add packages that the bundle should export. This is your own code that needs to be included in the bundle and can be used when your package is required by other packages.
