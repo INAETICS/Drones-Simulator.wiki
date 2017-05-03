@@ -1,6 +1,6 @@
 Time is measured in weeks
 
-The period for milestone 2a & 2b is unclear if we will make that. Milestone 0 and 1 is our realistic target. 
+Milestone 0, 1 & 2a is our realistic target. 
 
 | From | Till | Milestone |  Deliverables                | Appointment when | Appointment               | Remarks       |
 |------|------|-----------|------------------------------|------------------|---------------------------|---------------|
