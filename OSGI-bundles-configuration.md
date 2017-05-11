@@ -32,3 +32,6 @@ Normally with default Java loading, all code is thrown onto a single pile and if
 
 ## Split big bundles into separate bundles
 OSGI allows communication through interfaces. Sometimes a bundle is big and the codebase contained is already split through communication channels and interfaces. This may sound like a prime-target to split into multiple subbundles. We deem that such a split depends completely on the situation. In our case, we have the game-engine bundle with a number of sub-bundles e.g. gameengine-gamestate-manager. These sub-bundles can now be swapped easily by using a different bundle with the same interface. This is especially useful for the aforementioned gamestate-manager and the physicsengine-driver. However, if there are no reusability or swappable concerns, this might increase the amount of bundles without any added benefit. 
+
+## Embeddable dependencies
+Sometimes you need a dependency for a single bundle and you do not want to add it as a bundle. You can choose to either bundle the dependency as java code which is not exported or embed the dependency .jar. The respective difference is noted in the Configuring bundle plugin as Private Package and EmbedDependency
