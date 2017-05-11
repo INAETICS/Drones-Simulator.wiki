@@ -30,3 +30,5 @@ The `<Import-Package>` instruction is a list of packages that are required by th
 
 In our case we had a optional dependency for RabbitMQ, codale.metrics which we did not use. In the RabbitMQ pom this was optional, and thus if it was not used, this was neither included. However, Felix still wants this package, since it will be imported automatically. To solve this, we excluded this from the Import-Package.
 
+## Private Package
+The `<Private-Package>` instruction is a list of packages which are added to the jar but are not exported by the bundle. This is useful when you need code-dependencies but do not want to export them or embed a jar.
