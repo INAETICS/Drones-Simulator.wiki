@@ -26,6 +26,7 @@ docker-composer up
 This runs rabbitmq and the game engine. Next all you have to do is start the visualisation, which is not done in a docker container.
 
 ## Running the visualisation
+We want to run the visualisation with the log level on warning. This will disable log messages on info level, which slow down the visualisation of the drones.
 ```
 cd bundles
 java -Dorg.ops4j.pax.logging.DefaultServiceLog.level=WARN -jar visualisation-0.1.jar 
