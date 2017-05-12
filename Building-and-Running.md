@@ -24,3 +24,9 @@ To run the docker images without rebuilding them, simply run the following comma
 docker-composer up
 ```
 This runs rabbitmq and the game engine. Next all you have to do is start the visualisation, which is not done in a docker container.
+
+## Running the visualisation
+```
+cd bundles
+java -Dorg.ops4j.pax.logging.DefaultServiceLog.level=WARN -jar visualisation-0.1.jar 
+```
