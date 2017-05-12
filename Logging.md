@@ -10,3 +10,11 @@ We integrated pax-logging to allow for a scala of logging API's and to aggregate
 ```
 
 - Now use ```import org.apache.log4j.Logger;``` and ```Logger.getLogger("<some logger grouping name>").{debug,fatal,info,warning,error,trace}("<some message>")``` to log your messages.
+
+- Default loglevel: `DEBUG` If you want to change this default, you can add the following system property in your felix config:
+```
+org.ops4j.pax.logging.DefaultServiceLog.level=<LEVEL>
+```
+Valid levels are: `NONE`,`OFF`,`DEBUG`,`INFO`,`ERROR`,`WARN`. As Pax uses log4j to output any log messages, please go to [here](https://logging.apache.org/log4j/2.x/manual/customloglevels.html) to see the order of log messages.
+
+- Please use version 1.10.0. 1.9.1 cannot use the default OFF loglevel.
